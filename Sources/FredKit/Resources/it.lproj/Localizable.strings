@@ -1,4 +1,3 @@
-
 "hrs" = "ore";
 "hr" = "ora";
 "years" = "anni";
@@ -9,3 +8,9 @@
 "days" = "giorni";
 "weeks" = "settimane";
 "week" = "settimana";
+"mins" = "min";
+"min" = "min";
+"sec" = "s";
+"s" = "s";
+"ms" = "ms";
+"ns" = "ns";

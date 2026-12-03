@@ -1,4 +1,3 @@
-
 "hrs" = "horas";
 "hr" = "hora";
 "years" = "años";
@@ -9,3 +8,9 @@
 "days" = "días";
 "weeks" = "semanas";
 "week" = "semana";
+"mins" = "min";
+"min" = "min";
+"sec" = "s";
+"s" = "s";
+"ms" = "ms";
+"ns" = "ns";
